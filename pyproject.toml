@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socket-activation-fd-ownership-validator"
+version = "1.0.0"
+description = "Deterministic validator for listener FD ownership, generation rollback and bounded SLO gates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task Agent" }]
+dependencies = []
+
+[project.scripts]
+listener-fd-ownership-validator = "socket_activation_fd_ownership.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["socket_activation_fd_ownership*"]

@@ -1,0 +1,9 @@
+{
+  "switch_ms": 80.0,
+  "total_messages": 1200000,
+  "lost_messages": 0,
+  "baseline_throughput_rps": 120000,
+  "hardened_throughput_rps": 113420,
+  "baseline_p99_ms": 1.82,
+  "hardened_p99_ms": 1.91
+}
